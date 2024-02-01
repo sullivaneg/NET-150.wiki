@@ -1,8 +1,3 @@
-A brief (one sentence) summary describing what you did in the lab.
-Any commands or instructions that you found useful and will need to use again in the future.
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
-
 In this lab we used Wireshark to observe and learn about MAC addresses. The first instruction I found useful was "ip route show" I only knew the windows ifconfig /all so it was nice to know the linux version too. I also knew how to sort the results on Wireshark from a previous class but it's always a nice reminder and it makes searching so much easier. One thing I noticed and I'm not sure if I did something wrong or ran into a problem but when it got to the second part of the lab and I pinged the timeslive link I got the same destination address as I did when I pinged my default gateway. I'm not sure if I was looking in the wrong place or not. I just wanted to note that. I ran it again to double check that I wasn't just accidentally looking at the old Wireshark capture but the same thing occurred. 
 # Questions
 ## What is a MAC address and what are its components?
