@@ -1,0 +1,4 @@
+# Part 1 of the lab
+This was fairly simple once I figured out subnetting. I made sure I understood the topic first and then I used the subnetting calculator to find the rest of the information. 
+# Part 2 of the lab
+I had a little more trouble with this section. For some reason the connection between the two routers deleted itself when I opened after not finishing working on it. That meant I couldn't ping across the routers, even following the steps in the lab. So I did some troubleshooting with Furkan after our quiz and used some knowledge of later information to finish the lab. I subnetted a new network for the connection between Mumbai and North American routers, then set up a static route for all of the subnets on each router and between the routers to be able to ping between North America and Mumbai. 
