@@ -31,7 +31,7 @@ From the syllabus: "This course introduces the student to the concepts and termi
 ## Module 4: Interconnecting LANs
 > [[Observing ARP in Packet Tracer]]      
 > [[Simple Routing Lab]]      
-> [[Simple 2-Network Packet Tracer Lab]]
+> [[Simple 2‐Network Packet Tracer Lab]]
 
 ## Module 5: Principles of Routed Networks
 > [[Routing Class Lab]]
